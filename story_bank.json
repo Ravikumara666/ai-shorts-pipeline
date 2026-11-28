@@ -414,5 +414,69 @@
       "He begins weaving blindly, translating every sound into magical patterns of thread.",
       "His masterwork stuns the village, proving that passion transcends physical sight."
     ]
+  },
+  {
+    "id": "story_027",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Original tale inspired by court folklore",
+    "series_title": "Tenali Rama and the Glass Elephant",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama wearing a vibrant orange turban and dhoti, holding a wooden measuring stick, warm sunlight, 9:16 vertical",
+    "core_plot": "A boastful nobleman claims he can weigh the wind. When the king demands proof, Tenali Rama devises a brilliant trick using a closed clay pot to save the court from embarrassment.",
+    "episode_beats": [
+      "A visiting nobleman boasts that his intellect is lighter and swifter than the wind itself.",
+      "The king challenges him to physically weigh the wind and bring it to the royal court.",
+      "The nobleman panics, realizing his foolish boast has trapped him.",
+      "Tenali Rama hands the nobleman a sealed clay pot, claiming it traps the morning breeze.",
+      "The court laughs as the nobleman is defeated by common sense, learning not to exaggerate."
+    ]
+  },
+  {
+    "id": "story_028",
+    "category": "Panchatantra Wisdom",
+    "region": "Central India Forests",
+    "source_note": "Adapted from classic animal fables",
+    "series_title": "The Weaver Bird and the Lazy Monkey",
+    "character_visual_anchor": "3D Pixar Disney animation style, a tiny bright yellow weaver bird with intricate feathers next to a fluffy brown monkey wearing a curious expression, lush jungle background, 9:16 vertical",
+    "core_plot": "A hardworking weaver bird warns a lazy monkey to build shelter before the monsoon. When heavy rains arrive, the monkey learns the true value of preparation.",
+    "episode_beats": [
+      "A tiny weaver bird spends sunny days meticulously building a hanging nest.",
+      "A lazy monkey lounges in the branches, laughing at the bird's hard work.",
+      "Dark monsoon clouds roll in, and torrential rain batters the forest canopy.",
+      "The soaked monkey shivers in the cold while the bird stays warm and dry.",
+      "The monkey apologizes and asks to learn how to build for the future."
+    ]
+  },
+  {
+    "id": "story_029",
+    "category": "Vikram and Betal",
+    "region": "Ujjain",
+    "source_note": "Original legend in the style of Vetala Panchavimshati",
+    "series_title": "King Vikram and the Golden Lotus",
+    "character_visual_anchor": "3D Pixar Disney animation style, brave King Vikram in royal armor with a glowing magical aura, carrying a floating spirit on his shoulder, mystical night setting, 9:16 vertical",
+    "core_plot": "King Vikram is tested by the playful spirit Betal with a riddle about true generosity. Vikram's wise answer satisfies the spirit, allowing his midnight journey to continue.",
+    "episode_beats": [
+      "King Vikram carries the mysterious spirit Betal through a silent, ghostly forest.",
+      "Betal poses a riddle about two generous friends who both give away the same magical flower.",
+      "Vikram pauses to analyze the true intent behind each friend's sacrifice.",
+      "The king delivers a brilliant answer proving that selfless intention outweighs the gift.",
+      "Betal laughs aloud, flying back to his tree and forcing Vikram to restart his quest."
+    ]
+  },
+  {
+    "id": "story_030",
+    "category": "Regional Folklore",
+    "region": "Punjab",
+    "source_note": "Folk legend of the rivers",
+    "series_title": "The Singing River of the Five Waters",
+    "character_visual_anchor": "3D Pixar Disney animation style, a young Punjabi girl in colorful traditional attire playing a wooden flute by a sparkling river, golden hour lighting, 9:16 vertical",
+    "core_plot": "A young shepherd girl discovers that playing her flute in harmony with the river makes the local crops grow twice as fast, teaching her the power of respecting nature.",
+    "episode_beats": [
+      "A shepherd girl notices her village fields are slowly drying up under a harsh sun.",
+      "She sits by the riverbank every evening, playing a soothing melody on her flute.",
+      "The river water begins to glow, rising softly to water the thirsty crops along the banks.",
+      "The village flourishes overnight, filled with lush green wheat and blooming flowers.",
+      "The villagers learn that music and gratitude can heal and awaken nature."
+    ]
   }
 ]
