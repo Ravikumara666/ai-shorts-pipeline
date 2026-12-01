@@ -478,5 +478,133 @@
       "The village flourishes overnight, filled with lush green wheat and blooming flowers.",
       "The villagers learn that music and gratitude can heal and awaken nature."
     ]
+  },
+  {
+    "id": "story_031",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Folk legend",
+    "series_title": "Tenali Rama and the Laughing Mirror",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama with a bright orange turban and expressive smirk, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A vain nobleman claims he can see the future in a special mirror, but Tenali Rama exposes the trick with a handful of common clay, teaching that truth cannot be replaced by illusion.",
+    "episode_beats": [
+      "A proud nobleman sells ordinary mirrors claiming they reveal tomorrow's fortune.",
+      "The entire royal court rushes to buy the expensive glass.",
+      "Tenali Rama brings a mud-covered mirror to the assembly.",
+      "He reveals that clear water and honest work show a true future better than glass.",
+      "The nobleman is humbled, and the king praises the value of practical reality."
+    ]
+  },
+  {
+    "id": "story_032",
+    "category": "Panchatantra Animal Fable",
+    "region": "Central India",
+    "source_note": "Original fable inspired by classic Panchatantra motifs",
+    "series_title": "The Squirrel and the Monsoon Cloud",
+    "character_visual_anchor": "3D Pixar Disney animation style, a fluffy little Indian palm squirrel with bright curious eyes holding a tiny twig, warm sunset lighting, 9:16 vertical",
+    "core_plot": "A tiny squirrel tries to save the forest from a drought by gathering dew drops, inspiring a mighty rain cloud to finally break its drought.",
+    "episode_beats": [
+      "A severe summer dries up the great banyan tree's roots.",
+      "The tiny squirrel begins collecting morning dew in a nutshell.",
+      "Larger animals mock the squirrel's impossible task.",
+      "The sheer dedication touches the passing monsoon cloud's heart.",
+      "The cloud pours down life-saving rain, proving small efforts matter."
+    ]
+  },
+  {
+    "id": "story_033",
+    "category": "Vikram and Betal Riddle",
+    "region": "Ujjain",
+    "source_note": "Original tale inspired by Vetal Panchatvimsati structure",
+    "series_title": "King Vikram and the Sculptor's Secret",
+    "character_visual_anchor": "3D Pixar Disney animation style, brave King Vikram in royal armor carrying a ghostly Betal on his shoulder, mysterious moonlight, 9:16 vertical",
+    "core_plot": "Betal asks Vikram a moral riddle about whether the creator of a priceless sculpture or the one who protected it deserves the real credit.",
+    "episode_beats": [
+      "Vikram carries the witty ghost through the silent dark forest.",
+      "Betal tells of a master sculptor and a brave guard who saved a temple.",
+      "The sculpture was destroyed by fire, but the guard saved the people inside.",
+      "Betal asks Vikram who holds the higher honor.",
+      "Vikram answers wisely, forcing Betal to fly back to his tree."
+    ]
+  },
+  {
+    "id": "story_034",
+    "category": "Regional Folk Tale",
+    "region": "Punjab",
+    "source_note": "Traditional Punjabi folklore",
+    "series_title": "The Baker's Sweet Aroma",
+    "character_visual_anchor": "3D Pixar Disney animation style, a cheerful Punjabi baker with a flour-dusted turban and warm smile, glowing oven light, 9:16 vertical",
+    "core_plot": "A greedy miser tries to charge a poor beggar just for smelling the fresh bread, but a wise judge turns the tables using the sound of jingling coins.",
+    "episode_beats": [
+      "A grumpy shopkeeper demands payment for smelling his baking bread.",
+      "The poor beggar is brought before the village court in distress.",
+      "The wise judge listens carefully to the absurd complaint.",
+      "He rules that the price of a smell is simply the sound of falling coins.",
+      "The greedy shopkeeper receives a fitting lesson in fair exchange."
+    ]
+  },
+  {
+    "id": "story_035",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Original tale inspired by court folklore",
+    "series_title": "Tenali Rama and the Royal Feather",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama holding a peacock feather, twinkling eyes, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A proud minister claims he can predict the exact weight of the king's royal crown using only a magic feather, but Tenali Rama proves that true wisdom lies in admitting what one does not know.",
+    "episode_beats": [
+      "The arrogant minister boasts about his supreme wisdom to King Krishnadevaraya.",
+      "He produces a 'magic' peacock feather that he claims weighs royal secrets.",
+      "Tenali Rama challenges him to weigh the feather against a simple grain of rice.",
+      "The minister fails to prove his trick and stammers in confusion.",
+      "The king laughs and rewards Tenali Rama, teaching that false pride always falls."
+    ]
+  },
+  {
+    "id": "story_036",
+    "category": "Panchatantra Animal Fable",
+    "region": "Central India Forests",
+    "source_note": "Original adaptation inspired by Panchatantra style",
+    "series_title": "The Banyan Tree's True Friend",
+    "character_visual_anchor": "3D Pixar Disney animation style, a chubby friendly porcupine with shiny quills, lush green forest background, warm cinematic lighting, 9:16 vertical",
+    "core_plot": "A lonely porcupine wants to play with the swift forest animals, but his quills scare them away until a sudden wildfire forces him to use his unique gifts to save everyone.",
+    "episode_beats": [
+      "Pip the porcupine feels sad because his prickly quills keep other animals at a distance.",
+      "A sudden spark starts a blazing wildfire in the dry summer forest.",
+      "The panicked animals get trapped behind a wall of fallen, burning branches.",
+      "Pip uses his strong quills to dig a safe underground tunnel to guide everyone out.",
+      "The animals cheer for Pip, learning that every unique trait has a special purpose."
+    ]
+  },
+  {
+    "id": "story_037",
+    "category": "Vikram and Betal",
+    "region": "Ujjain",
+    "source_note": "Original legend in the Vikramaditya tradition",
+    "series_title": "King Vikram and the Crystal River",
+    "character_visual_anchor": "3D Pixar Disney animation style, brave King Vikram in royal armor carrying a mystical corpse, glowing blue river, moody cinematic lighting, 9:16 vertical",
+    "core_plot": "King Vikram must carry the talkative Betal across a magical river that only freezes if someone speaks a pure, selfless truth, leading to a profound moral puzzle about sacrifice.",
+    "episode_beats": [
+      "King Vikram hoists the ghostly Betal onto his shoulder in the silent midnight forest.",
+      "Betal poses a tricky riddle about a prince who gave up his kingdom for a stranger.",
+      "The magical river blocks their path, demanding a declaration of pure selflessness.",
+      "Vikram solves the riddle by explaining that true power is found in giving, not taking.",
+      "The river parts instantly, and Betal slips back to his tree with a quiet chuckle."
+    ]
+  },
+  {
+    "id": "story_038",
+    "category": "Regional Folklore",
+    "region": "Rajasthan",
+    "source_note": "Original Rajasthani folk-style fable",
+    "series_title": "The Desert Boy and the Singing Clay Pot",
+    "character_visual_anchor": "3D Pixar Disney animation style, a young Rajasthani boy in a colorful turban holding a terracotta pot, golden desert sunset, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A young potter makes an ordinary clay pot that magically hums melodies only when filled with pure drinking water shared freely with weary desert travelers.",
+    "episode_beats": [
+      "Karan crafts a simple terracotta pot under the blazing Thar desert sun.",
+      "He places the pot by the dusty road so tired travelers can drink cool water for free.",
+      "The pot begins to hum sweet, soothing tunes whenever a truly grateful traveler drinks.",
+      "A greedy merchant tries to steal the singing pot, but it remains completely silent for him.",
+      "Karan smiles, learning that kindness and generosity make even ordinary clay sing."
+    ]
   }
 ]
