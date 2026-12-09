@@ -606,5 +606,133 @@
       "A greedy merchant tries to steal the singing pot, but it remains completely silent for him.",
       "Karan smiles, learning that kindness and generosity make even ordinary clay sing."
     ]
+  },
+  {
+    "id": "story_039",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Original tale inspired by traditional Tenali Rama folklore",
+    "series_title": "Tenali Rama and the Blue Parrot",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama with bright orange turban, playful smirk, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A proud courtier bets he can outsmart Tenali Rama using a brilliantly painted blue parrot, but Tenali uses a simple jar of water to reveal the trick, teaching that natural truth always outshines artificial deceit.",
+    "episode_beats": [
+      "A boastful courtier challenges Tenali Rama with a rare foreign blue parrot.",
+      "The courtier claims the parrot speaks prophecies and demands a heavy prize.",
+      "Tenali Rama calmly requests to test the bird in a closed room with water.",
+      "The parrot's blue paint washes off in the rain, exposing it as an ordinary pigeon.",
+      "The king laughs heartily, and the courtier learns that false shine fades quickly."
+    ]
+  },
+  {
+    "id": "story_040",
+    "category": "Panchatantra",
+    "region": "Central India",
+    "source_note": "Classic Panchatantra style fable adaptation",
+    "series_title": "The Weaver's Magical Loom",
+    "character_visual_anchor": "3D Pixar Disney animation style, a cheerful village weaver with colorful thread spools, bright expressive eyes, warm cinematic lighting, 9:16 vertical",
+    "core_plot": "A lazy weaver tries to fake a magical cloth to cheat the village chief, but when forced to weave it overnight, he discovers that steady, honest hard work creates the truest magic of all.",
+    "episode_beats": [
+      "A lazy weaver boasts to the village chief about a cloth that only the wise can see.",
+      "Greedy for a reward, the chief pays him in advance and waits eagerly.",
+      "Panicking, the weaver sits at his empty loom all night, working tirelessly.",
+      "He actually weaves a stunning, genuine masterpiece out of sheer panic and effort.",
+      "The chief praises the invisible magic, but the weaver realizes honest labor is the real spell."
+    ]
+  },
+  {
+    "id": "story_041",
+    "category": "Vikram and Betal",
+    "region": "Ujjain",
+    "source_note": "Original Vikram and Betal style moral puzzle",
+    "series_title": "King Vikram and the Three Footprints",
+    "character_visual_anchor": "3D Pixar Disney animation style, noble King Vikram with a silver crown and determined gaze, mysterious foggy backdrop, 9:16 vertical",
+    "core_plot": "King Vikram carries the mischievous corpse Betal through a dark forest, and Betal poses a riddle about three travelers who shared a single destiny, forcing the king to choose between duty and clever logic.",
+    "episode_beats": [
+      "King Vikram silently carries Betal through the dense, moonlit woods.",
+      "Betal tells the tale of three brothers who each saved a kingdom in unique ways.",
+      "A fierce storm threatens to destroy their hard-earned treasures forever.",
+      "Betal asks Vikram which brother truly deserved the greatest royal honor.",
+      "Vikram gives a wise answer, and Betal flies back to the banyan tree with a chuckle."
+    ]
+  },
+  {
+    "id": "story_042",
+    "category": "Regional Legend",
+    "region": "Rajasthan",
+    "source_note": "Folk tale inspired by desert traditions",
+    "series_title": "The Star-Catching Camel",
+    "character_visual_anchor": "3D Pixar Disney animation style, a friendly golden-brown desert camel with twinkling star accessories, warm sunset palette, 9:16 vertical",
+    "core_plot": "A little camel believes the desert oasis reflects fallen stars and tries to collect them all in a clay jar, learning from a wise old tortoise that true beauty shines brightest when shared with others.",
+    "episode_beats": [
+      "A lonely young camel spots bright twinkling lights in the desert waterhole.",
+      "He carefully scoops the water into clay jars, hoping to keep the stars forever.",
+      "By morning, the water evaporates and the jars are empty, making the camel sad.",
+      "A wise old tortoise shows him how the stars actually live forever in the vast night sky.",
+      "The camel smiles, understanding that some wonders are meant to be admired, not owned."
+    ]
+  },
+  {
+    "id": "story_043",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Original tale inspired by traditional Tenali Rama folklore",
+    "series_title": "Tenali Rama and the Shadow Merchant",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama in bright silk dhoti with an amused twinkle in his eye, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A haughty merchant demands tax from street vendors for using the sunlight's shadow. Tenali Rama tricks him into paying the king for renting the sky, teaching that foolish greed is easily defeated by a sharper wit.",
+    "episode_beats": [
+      "A wealthy merchant claims he owns the shadows cast by the sun on the bazaar ground and demands rent from poor stall owners.",
+      "The distressed vendors appeal to King Krishnadevaraya, but the merchant uses clever legal jargon to defend his bizarre claim.",
+      "Tenali Rama steps forward and solemnly asks the court if the clouds and sky also belong to the merchant.",
+      "When the greedy merchant greedily claims ownership of the sky, Tenali Rama asks how much rent he owes the kingdom for letting his shadows float through the royal air.",
+      "Realizing he has outsmarted himself, the foolish merchant drops his claim, and peace returns to the market."
+    ]
+  },
+  {
+    "id": "story_044",
+    "category": "Vikram and Betal",
+    "region": "Ujjain",
+    "source_note": "Original moral riddle inspired by Baital Pachisi motifs",
+    "series_title": "King Vikram and the Weaver's Thread",
+    "character_visual_anchor": "3D Pixar Disney animation style, brave King Vikram carrying a mischievous vampire ghost Betal on his shoulder, mystical moonlight, 9:16 vertical",
+    "core_plot": "King Vikram carries the corpse-spirit Betal through a dark forest. Betal poses a tricky moral dilemma about a weaver who creates a garment for two different people, testing the king's wisdom and breaking his silence.",
+    "episode_beats": [
+      "King Vikram silently walks through the misty burial ground with the heavy Vetala perched upon his sturdy shoulder.",
+      "Betal tells the story of a master weaver who promised his finest silk scarf to both his loyal sister and his wise teacher on the exact same day.",
+      "With only enough thread for one garment, the weaver cleverly wove a fabric that changed colors depending on who wore it, satisfying both.",
+      "Betal asks Vikram: 'Who truly owned the magic scarf, the sister or the teacher, since neither got the exact original color?'",
+      "Vikram breaks his silence to answer with profound wisdom, forcing Betal to fly back to his tree and restart the journey."
+    ]
+  },
+  {
+    "id": "story_045",
+    "category": "Panchatantra",
+    "region": "Central Indian Forests",
+    "source_note": "Original animal fable in the classic Panchatantra tradition",
+    "series_title": "The Tiger, the Tortoise, and the Echo",
+    "character_visual_anchor": "3D Pixar Disney animation style, a wise old Indian star tortoise with glowing patterns on its shell speaking to a confused orange tiger, lush jungle, 9:16 vertical",
+    "core_plot": "A fierce tiger tries to bully the jungle animals by claiming he is the strongest roarer. A tiny tortoise uses a deep rocky canyon's echo to make the tiger fight his own reflection, teaching that pride leads to self-defeat.",
+    "episode_beats": [
+      "A proud tiger terrorizes the jungle inhabitants, boasting that his roar is so powerful it shakes the very roots of the earth.",
+      "A wise old tortoise decides to humble the arrogant beast and challenges him to a roaring contest near a deep canyon.",
+      "The tiger lets out a ferocious roar, and the canyon's powerful echo bounces back twice as loud, startling the beast.",
+      "Believing another mighty tiger is hiding in the gorge, the foolish tiger roars louder and leaps into the canyon waters to fight his own reflection.",
+      "The tiger climbs out soaked and humbled, learning that true strength doesn't need loud boasts."
+    ]
+  },
+  {
+    "id": "story_046",
+    "category": "Regional Legend",
+    "region": "Rajasthan",
+    "source_note": "Original desert folklore",
+    "series_title": "The Desert Boy and the Singing Star",
+    "character_visual_anchor": "3D Pixar Disney animation style, a young Rajasthani boy in a colorful turban holding a glowing brass lantern in a starlit desert, magical dunes, 9:16 vertical",
+    "core_plot": "A young shepherd boy in the Thar desert wishes to capture the music of falling stars. A friendly desert fox shows him that true music comes from listening to the earth's quiet winds, teaching patience and appreciation for nature.",
+    "episode_beats": [
+      "Little Kaanu sits on a sandy dune every night, desperately trying to catch falling shooting stars in his empty clay pot to hear them sing.",
+      "A desert fox with shimmering fur appears and gently laughs, explaining that stars are meant to light the sky, not be trapped in pottery.",
+      "The fox tells Kaanu to press his ear to the whistling desert sand instead, where the whispers of ancient rivers still sleep.",
+      "Kaanu listens closely and hears the magical, soothing hum of the wind blowing through the dune grass and hollow rocks.",
+      "The boy smiles, realizing that the desert itself is the greatest orchestra in the world."
+    ]
   }
 ]
