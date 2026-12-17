@@ -734,5 +734,133 @@
       "Kaanu listens closely and hears the magical, soothing hum of the wind blowing through the dune grass and hollow rocks.",
       "The boy smiles, realizing that the desert itself is the greatest orchestra in the world."
     ]
+  },
+  {
+    "id": "story_047",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Original tale inspired by court folklore",
+    "series_title": "Tenali Rama and the Silver Moon",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama holding a silver tray, twinkling eyes, vibrant warm lighting, 9:16 vertical",
+    "core_plot": "A haughty minister challenges Tenali Rama to bring him a piece of the moon. Tenali uses a basin of water and a silver coin, teaching that practical wit outshines arrogance.",
+    "episode_beats": [
+      "An arrogant minister demands a piece of the moon as a gift.",
+      "Tenali Rama asks for a single night and a deep silver basin.",
+      "He fills the basin with water, reflecting the full moon perfectly.",
+      "When the minister tries to grab the reflection, his hands get wet, revealing the illusion.",
+      "The court laughs, and the minister learns humility through wit."
+    ]
+  },
+  {
+    "id": "story_048",
+    "category": "Panchatantra Animal Fable",
+    "region": "Central India Forests",
+    "source_note": "Traditional Panchatantra style moral fable",
+    "series_title": "The Porcupine Who Shared His Quills",
+    "character_visual_anchor": "3D Pixar Disney animation style, a friendly porcupine with soft glowing quills, lush green forest background, cinematic lighting, 9:16 vertical",
+    "core_plot": "A lonely porcupine is avoided by forest animals due to his sharp quills, until a sudden forest fire forces him to use his quills as makeshift torches to guide everyone to safety.",
+    "episode_beats": [
+      "Animals keep their distance from Piku the porcupine because of his prickly quills.",
+      "A sudden wildfire traps the forest inhabitants in the dark night.",
+      "Piku bravely rolls himself into a ball, his quills catching safe embers to light the path.",
+      "He leads all the terrified animals safely across the river.",
+      "The animals realize every unique trait has a purpose; true friends look past appearances."
+    ]
+  },
+  {
+    "id": "story_049",
+    "category": "Vikram and Betal",
+    "region": "Ujjain",
+    "source_note": "Inspired by Vikram-Betal folktales",
+    "series_title": "King Vikram and the Stone Weaver",
+    "character_visual_anchor": "3D Pixar Disney animation style, brave King Vikram carrying a mischievous Betal on his shoulder, ancient misty jungle, 9:16 vertical",
+    "core_plot": "Betal poses a riddle about whether an artist who paints a dream or one who lives it is wiser, testing Vikram's wisdom under the silent moon.",
+    "episode_beats": [
+      "King Vikram walks silently through the graveyard with the hanging Betal.",
+      "Betal tells the tale of two friends: one paints grand palaces, the other builds simple huts.",
+      "A storm destroys both; the painter's dreams fade, but the builder's sturdy huts shelter the poor.",
+      "Betal asks Vikram which friend possessed true vision.",
+      "Vikram gives a wise answer, proving action surpasses mere imagination."
+    ]
+  },
+  {
+    "id": "story_050",
+    "category": "Regional Legend",
+    "region": "Kashmir",
+    "source_note": "Original regional folktale adaptation",
+    "series_title": "The Saffron Boy and the Frost Giant",
+    "character_visual_anchor": "3D Pixar Disney animation style, a young Kashmiri boy in a wooln tunic holding a glowing saffron flower, snowy mountains, 9:16 vertical",
+    "core_plot": "A brave young boy melts the heart of the grumpy Frost Giant guarding the valley by offering him a warm cup of saffron tea, bringing eternal spring to the mountains.",
+    "episode_beats": [
+      "An icy winter grips the valley because the Frost Giant locks away the warm sun.",
+      "Little Tariq climbs the frozen peak carrying his grandmother's special saffron tea.",
+      "He offers the steaming cup to the giant instead of fighting him.",
+      "The warm tea melts the giant's icy exterior and his lonely heart.",
+      "The giant smiles, letting the spring bloom across the valleys forever."
+    ]
+  },
+  {
+    "id": "story_051",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Original story inspired by folk tradition",
+    "series_title": "Tenali Rama and the Crimson Saffron",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama with a bright orange turban and playful smirk, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A proud spice merchant claims his saffron can cure any sadness. Tenali Rama buys it, brings it back saying the spice refused to smile, and tricks the merchant into refunding the gold through public laughter, teaching that deceit cannot hide behind sweet words.",
+    "episode_beats": [
+      "A proud merchant sells wildly expensive saffron with magical happiness claims.",
+      "Tenali Rama purchases a box and takes it home to test the claim.",
+      "Tenali returns the next day complaining the saffron refused to smile.",
+      "The merchant laughs at the silly complaint, denying a refund.",
+      "Tenali notes the merchant's laughter proved happiness is free, not bought."
+    ]
+  },
+  {
+    "id": "story_052",
+    "category": "Vikram and Betal",
+    "region": "Ujjain",
+    "source_note": "Original tale in the classic Baital Pachisi style",
+    "series_title": "King Vikram and the Glass Mirror",
+    "character_visual_anchor": "3D Pixar Disney animation style, brave King Vikram in royal armor carrying a ghost on his back, moody atmospheric lighting, 9:16 vertical",
+    "core_plot": "Betal asks Vikram a moral riddle about an artist who painted a flawless portrait that caused vanity, and another who painted an honest mirror. Vikram solves it wisely, declaring truth greater than flattery.",
+    "episode_beats": [
+      "King Vikram walks silently through the dark forest with Betal on his back.",
+      "Betal tells the tale of two royal painters and their contrasting works.",
+      "One painter flattered the king's ego; the other showed his tired wrinkles.",
+      "Betal asks which artist truly loved the kingdom more.",
+      "Vikram gives the wise answer, breaking the spell and forcing Betal to fly back."
+    ]
+  },
+  {
+    "id": "story_053",
+    "category": "Panchatantra Wisdom",
+    "region": "Central India Forests",
+    "source_note": "Original fable in the classical animal wisdom tradition",
+    "series_title": "The Weaver Bird and the Cloud",
+    "character_visual_anchor": "3D Pixar Disney animation style, a tiny industrious weaver bird with bright yellow feathers holding a blade of grass, warm golden hour lighting, 9:16 vertical",
+    "core_plot": "A tiny weaver bird builds its nest during a severe drought while other animals mock it for wasting energy. When the monsoon finally breaks, the sturdy nest saves its family, proving foresight beats temporary comfort.",
+    "episode_beats": [
+      "A severe drought parches the forest, making animals lazy and hopeless.",
+      "A small weaver bird tirelessly gathers twigs to build a hanging nest.",
+      "Bigger animals laugh at the bird for working under a blazing sun.",
+      "Suddenly, violent monsoon floods sweep through the dry riverbeds.",
+      "The sturdy nest stays safe above water, teaching the value of preparation."
+    ]
+  },
+  {
+    "id": "story_054",
+    "category": "Regional Legend",
+    "region": "Kutch, Gujarat",
+    "source_note": "Folk legend of the white salt desert",
+    "series_title": "The Salt Merchant's Singing Camel",
+    "character_visual_anchor": "3D Pixar Disney animation style, a cheerful desert boy in traditional Kutchi mirror-work attire alongside a smiling white camel, glowing starlight lighting, 9:16 vertical",
+    "core_plot": "A young boy in the salt desert trains a camel that refuses to walk unless it hears a specific folk tune. When thieves try to steal the caravan at night, the boy stops singing, and the silent camel sits down, trapping the thieves until dawn.",
+    "episode_beats": [
+      "A young boy travels across the vast white salt desert with his loyal camel.",
+      "The special camel will only move forward when the boy sings a cheerful folk song.",
+      "Greedy desert thieves attempt to steal the spice caravan under the moonlit night.",
+      "The quick-thinking boy instantly stops singing his marching song.",
+      "The stubborn camel sits down firmly, pinning the surprised thieves until guards arrive."
+    ]
   }
 ]
