@@ -2966,5 +2966,61 @@
         }
       }
     }
+  },
+  "story_054_ep1": {
+    "story_id": "story_054",
+    "episode": 1,
+    "prompt_hash": "e789f9a3afdb1f8689c697d7c2e4791ef6ff029c08ec76280163fecb525a5998",
+    "status": "completed",
+    "manifest_path": "output_build/story_054_ep1/episode_manifest.json",
+    "uploads": {
+      "kn": {
+        "status": "uploaded",
+        "video_id": "xhdWtpQKWQY"
+      },
+      "te": {
+        "status": "uploaded",
+        "video_id": "nLkuHAAF74k"
+      },
+      "hi": {
+        "status": "uploaded",
+        "video_id": "Zy5gYRlbVu4"
+      }
+    },
+    "meta_uploads": {
+      "kn": {
+        "facebook": {
+          "status": "failed",
+          "post_id": null,
+          "error": "Facebook Reel start failed (HTTP 400): {'message': 'Error validating access token: Session has expired on Sunday, 15-Nov-26 03:00:00 PST. The current time is Monday, 21-Dec-26 13:26:59 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 463, 'fbtrace_id': 'A7HXyN4X2oFoBGoycmCxu5i'}"
+        },
+        "instagram": {
+          "status": "pending",
+          "post_id": null
+        }
+      },
+      "te": {
+        "facebook": {
+          "status": "failed",
+          "post_id": null,
+          "error": "Facebook Reel start failed (HTTP 400): {'message': 'Error validating access token: Session has expired on Sunday, 15-Nov-26 03:00:00 PST. The current time is Monday, 21-Dec-26 13:26:59 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 463, 'fbtrace_id': 'AjjaTy7dhJ4LyYUy9A1mIwU'}"
+        },
+        "instagram": {
+          "status": "pending",
+          "post_id": null
+        }
+      },
+      "hi": {
+        "facebook": {
+          "status": "failed",
+          "post_id": null,
+          "error": "Facebook Reel start failed (HTTP 400): {'message': 'Error validating access token: Session has expired on Sunday, 15-Nov-26 03:00:00 PST. The current time is Monday, 21-Dec-26 13:26:59 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 463, 'fbtrace_id': 'AyzffRq-3-wOOwYW_BfY9vI'}"
+        },
+        "instagram": {
+          "status": "pending",
+          "post_id": null
+        }
+      }
+    }
   }
 }
