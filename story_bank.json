@@ -862,5 +862,69 @@
       "The quick-thinking boy instantly stops singing his marching song.",
       "The stubborn camel sits down firmly, pinning the surprised thieves until guards arrive."
     ]
+  },
+  {
+    "id": "story_055",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Original tale inspired by Tenali Rama folklore",
+    "series_title": "Tenali Rama and the Indigo Scent",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama with a bright orange turban and sharp witty eyes, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A vain perfume maker claims he can bottle the fragrance of the wind, tricking royal buyers, until Tenali Rama invites him to catch the wind in a sieve.",
+    "episode_beats": [
+      "The arrogant perfumer sells invisible scents to the royal court.",
+      "King Krishnadevaraya is impressed and offers a heavy bag of gold.",
+      "Tenali Rama inspects the empty crystal bottle with a knowing grin.",
+      "Tenali challenges the perfumer to trap a gust of wind in an open basket.",
+      "The perfumer stammers and confesses his fraud, learning humility."
+    ]
+  },
+  {
+    "id": "story_056",
+    "category": "Vikram and Betal",
+    "region": "Ujjain",
+    "source_note": "Original moral riddle inspired by Baital Pachisi style",
+    "series_title": "King Vikram and the Weaver's Star",
+    "character_visual_anchor": "3D Pixar Disney animation style, brave King Vikram in royal armor carrying a ghostly vampire on his back, moody moonlight, 9:16 vertical",
+    "core_plot": "Betal asks Vikram whether the one who spins the thread or the one who wears the cloth owns the true labor, leading to a profound lesson on appreciation.",
+    "episode_beats": [
+      "Vikram carries the talking spirit through the dark, quiet cremation ground.",
+      "Betal poses a tricky riddle about a magnificent royal robe.",
+      "Two artisans argue over whose dedication matters more to the craft.",
+      "Vikram answers wisely, realizing every step of creation holds equal value.",
+      "Betal laughs and flies back to his tree as the dawn breaks."
+    ]
+  },
+  {
+    "id": "story_057",
+    "category": "Panchatantra Animal Fable",
+    "region": "Central Indian Forests",
+    "source_note": "Original Panchatantra-style fable",
+    "series_title": "The Myna Who Saved the Monsoon",
+    "character_visual_anchor": "3D Pixar Disney animation style, a cheerful blue myna with expressive feathers holding a tiny twig, warm sunset glow, 9:16 vertical",
+    "core_plot": "When a selfish tiger blocks the only forest spring, a tiny myna gathers all the valley birds to dig a new channel, proving teamwork overcomes tyranny.",
+    "episode_beats": [
+      "A fierce tiger claims ownership of the last remaining jungle waterhole.",
+      "The smaller animals grow thirsty and despair in the summer heat.",
+      "A brave little myna encourages everyone to work together instead of fighting.",
+      "Hundreds of beaks peck out a brand new stream from the rocky hill.",
+      "Water flows freely for all, leaving the lonely tiger with no power."
+    ]
+  },
+  {
+    "id": "story_058",
+    "category": "Regional Legend",
+    "region": "Rajasthan",
+    "source_note": "Original desert folklore adaptation",
+    "series_title": "The Potter of Thar and the Sunbeam",
+    "character_visual_anchor": "3D Pixar Disney animation style, an elderly Rajasthani potter with a friendly mustache surrounded by glowing clay pots, desert dust motes, 9:16 vertical",
+    "core_plot": "An old potter bakes clay lamps that shine brighter than others because he mixes them with desert sand and songs, teaching a greedy tax collector that true art cannot be taxed.",
+    "episode_beats": [
+      "An old potter creates simple clay diyas that shimmer with magical warmth.",
+      "A greedy village tax collector demands a heavy fee for the special glow.",
+      "The potter smiles and hands him a lamp that instantly turns cold and dark.",
+      "The collector realizes joy and art vanish when met with greed.",
+      "The potter continues to gift light to those who appreciate beauty."
+    ]
   }
 ]
