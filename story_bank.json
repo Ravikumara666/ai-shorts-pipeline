@@ -926,5 +926,69 @@
       "The collector realizes joy and art vanish when met with greed.",
       "The potter continues to gift light to those who appreciate beauty."
     ]
+  },
+  {
+    "id": "story_059",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Folk legend adapted for children",
+    "series_title": "Tenali Rama and the Copper Coin",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama with a bright white turban, twinkling eyes, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A boastful royal physician claims he can cure any ailment with a magical medicine, but Tenali Rama exposes his trickery using ordinary spiced buttermilk, teaching that false claims crumble under simple truth.",
+    "episode_beats": [
+      "A proud doctor arrives at Krishnadevaraya's court selling expensive fake potions.",
+      "He claims his bitter potion cures all laziness and dishonesty instantly.",
+      "Tenali Rama buys a bottle and challenges the doctor to drink his own brew first.",
+      "The doctor makes up an excuse and accidentally reveals the medicine is just tinted water.",
+      "The king banishes the fraud, proving honesty is the best medicine."
+    ]
+  },
+  {
+    "id": "story_060",
+    "category": "Panchatantra Wisdom",
+    "region": "Madhya Pradesh",
+    "source_note": "Classic Panchatantra adaptation",
+    "series_title": "The Weaver's Clever Shadow",
+    "character_visual_anchor": "3D Pixar Disney animation style, a cheerful little woodpecker with bright red feathers and sparkling intelligent eyes, lush jungle backdrop, 9:16 vertical",
+    "core_plot": "A tiny woodpecker helps a massive royal elephant find water during a terrible drought, teaching the lesson that true strength is measured by kindness, not size.",
+    "episode_beats": [
+      "A severe drought parches the ancient forest, leaving animals desperate for water.",
+      "A proud elephant refuses to let smaller creatures near the last hidden spring.",
+      "The tiny woodpecker notices a blocked underground stream beneath a boulder.",
+      "Using sheer teamwork, the tiny bird rallies other small animals to clear the path.",
+      "Water flows freely for all, and the humbled elephant learns to respect the small."
+    ]
+  },
+  {
+    "id": "story_061",
+    "category": "Vikram and Betal Riddle",
+    "region": "Ujjain",
+    "source_note": "Original folklore-style puzzle tale",
+    "series_title": "King Vikram and the Silent Potter",
+    "character_visual_anchor": "3D Pixar Disney animation style, noble King Vikram in royal armor holding a glowing sword, mysterious graveyard setting, 9:16 vertical",
+    "core_plot": "King Vikram encounters a potter who values a cracked clay pot over a golden vase, forcing the king to solve a profound riddle about sentimental value versus wealth.",
+    "episode_beats": [
+      "King Vikram walks through a misty village at midnight carrying the stubborn Betal.",
+      "Betal poses a riddle about a humble potter who refuses a king's ransom for a broken pot.",
+      "The pot was molded by the potter's late mother using soil from their first home.",
+      "King Vikram answers that emotional heritage outshines all material riches.",
+      "Satisfied by the wise reply, Betal flies back to the ancient tree, smiling."
+    ]
+  },
+  {
+    "id": "story_062",
+    "category": "Regional Legend",
+    "region": "Kashmir",
+    "source_note": "Kashmiri folk tale adaptation",
+    "series_title": "The Saffron Boy and the Frost Wind",
+    "character_visual_anchor": "3D Pixar Disney animation style, a young Kashmiri boy in a traditional embroidered phiran holding a glowing purple saffron flower, snowy mountain backdrop, 9:16 vertical",
+    "core_plot": "A young boy braves an early winter frost to save his village's saffron harvest, melting the ice with a song of gratitude passed down by his grandfather.",
+    "episode_beats": [
+      "An unexpected early snowstorm threatens to freeze the delicate saffron blossoms.",
+      "Villagers panic as their entire year's livelihood is buried under thick white frost.",
+      "A brave young boy remembers his grandfather's gentle song for the mountain winds.",
+      "He sings out softly in the freezing dawn, playing a simple wooden flute.",
+      "A warm breeze sweeps down the valley, melting the snow and saving the golden-purple crop."
+    ]
   }
 ]
