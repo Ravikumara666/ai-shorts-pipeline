@@ -990,5 +990,69 @@
       "He sings out softly in the freezing dawn, playing a simple wooden flute.",
       "A warm breeze sweeps down the valley, melting the snow and saving the golden-purple crop."
     ]
+  },
+  {
+    "id": "story_063",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Original tale inspired by traditional Tenali Rama folklore",
+    "series_title": "Tenali Rama and the Golden Cabbage",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama with a tilted turban and mischievous grin, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A boastful traveler claims he can grow a golden vegetable overnight, but Tenali Rama exposes his fake seed scam by demanding a receipt signed by the Sun, teaching that tricksters always trip over their own lies.",
+    "episode_beats": [
+      "A flashy traveler arrives in Vijayanagara claiming he sells seeds of pure gold.",
+      "King Krishnadevaraya is intrigued and offers a heavy bag of coins for the magical seeds.",
+      "Tenali Rama inspects the tiny seeds and immediately suspects a fraud.",
+      "Tenali Rama asks for a receipt written in sunlight, trapping the cheat in his own impossible claims.",
+      "The traveler confesses, reminding everyone that shortcuts and lies never bear real fruit."
+    ]
+  },
+  {
+    "id": "story_064",
+    "category": "Panchatantra Wisdom",
+    "region": "Central India",
+    "source_note": "Original Panchatantra-style fable",
+    "series_title": "The Weaver's Starry Journey",
+    "character_visual_anchor": "3D Pixar Disney animation style, a wise old Indian weaver with spectacles and a colorful patchwork vest, warm glowing lighting, 9:16 vertical",
+    "core_plot": "A little weaver tries to catch falling stars to make a glowing blanket, only to realize that true warmth comes from sharing blankets with neighbors on cold nights.",
+    "episode_beats": [
+      "A hardworking weaver admires the starry night sky and wishes to weave a blanket of stars.",
+      "He spends nights chasing reflections in puddles, trying to catch the glowing light.",
+      "A wise village elder points out that cold villagers are shivering without any covers.",
+      "The weaver uses his finest warm threads to make ordinary blankets for everyone in need.",
+      "Surrounded by grateful, smiling friends, he realizes kindness is the brightest light of all."
+    ]
+  },
+  {
+    "id": "story_065",
+    "category": "Vikram and Betal",
+    "region": "Ujjain",
+    "source_note": "Original legend adapted from Vikram-Betal story traditions",
+    "series_title": "King Vikram and the Singing Stone",
+    "character_visual_anchor": "3D Pixar Disney animation style, noble King Vikram in royal armor carrying a tricky goblin on his back, mysterious twilight glow, 9:16 vertical",
+    "core_plot": "A magical stone sings only when someone speaks an absolute truth, prompting Betal to pose a moral dilemma about whether protecting a secret friend is better than blurting out a fact.",
+    "episode_beats": [
+      "King Vikram walks through the dark forest carrying the mischievous ghost Betal.",
+      "Betal presents a stone that rings like a bell whenever a person speaks an unselfish truth.",
+      "A test is posed: Is it better to reveal a harmless secret or protect a frightened companion?",
+      "Vikram wisely explains that compassion outweighs cold facts when lives are at stake.",
+      "Pleased by the wise answer, Betal slips away into the trees once again."
+    ]
+  },
+  {
+    "id": "story_066",
+    "category": "Regional Folk Legend",
+    "region": "Assam",
+    "source_note": "Folk-inspired regional legend",
+    "series_title": "The Hornbill Who Lost His Colors",
+    "character_visual_anchor": "3D Pixar Disney animation style, a cheerful colorful hornbill with a large curved beak, lush green jungle background, 9:16 vertical",
+    "core_plot": "A vain hornbill trades his bright feathers for a shiny crown of glass, but when a forest fire breaks out, he learns that true beauty lies in helping others escape safely.",
+    "episode_beats": [
+      "A vain hornbill admires his reflection in the river, wishing for an even brighter crown.",
+      "A mysterious forest spirit offers him a heavy glass crown that sparkles like diamonds.",
+      "The heavy crown makes him too slow to fly when a sudden smoke warning echoes through the trees.",
+      "He drops the vanity crown to carry tiny fledglings to safety on his broad back.",
+      "Though his feathers are ruffled, the forest animals cheer for his brave and golden heart."
+    ]
   }
 ]
