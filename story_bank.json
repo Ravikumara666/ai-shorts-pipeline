@@ -1054,5 +1054,69 @@
       "He drops the vanity crown to carry tiny fledglings to safety on his broad back.",
       "Though his feathers are ruffled, the forest animals cheer for his brave and golden heart."
     ]
+  },
+  {
+    "id": "story_067",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Original story inspired by Tenali Rama folklore traditions",
+    "series_title": "Tenali Rama and the Whispering Lantern",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama with saffron turban and twinkling eyes, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A proud nobleman claims his magical lantern can hear truth, but Tenali Rama uses a simple oil trick to reveal the nobleman is actually stealing from the royal treasury, teaching that truth always outshines false magic.",
+    "episode_beats": [
+      "A proud nobleman presents a glowing brass lantern to King Krishnadevaraya.",
+      "The nobleman claims the lantern whispers the names of dishonest people.",
+      "Tenali Rama inspects the lantern with a knowing smile and borrows it for the night.",
+      "By sunrise, Tenali fills the lantern with a special soot that stains the thief's hands.",
+      "The nobleman's black hands expose his theft, proving wits surpass fake magic."
+    ]
+  },
+  {
+    "id": "story_068",
+    "category": "Vikram and Betal",
+    "region": "Ujjain",
+    "source_note": "Original tale in the style of Baital Pachisi",
+    "series_title": "King Vikram and the Riddle of the Wind",
+    "character_visual_anchor": "3D Pixar Disney animation style, brave King Vikram in royal armor carrying a ghostly corpse, moody mystical lighting, 9:16 vertical",
+    "core_plot": "King Vikram carries the Betal through the dark forest, and the spirit poses a riddle about a selfless mother and a brave soldier; Vikram solves it wisely, learning that sacrifice without wisdom leads to sorrow.",
+    "episode_beats": [
+      "King Vikram walks silently through the cremation ground with the stubborn Betal.",
+      "The Betal tells a tale of a mother and a guard who both tried to save a burning palace.",
+      "Only one could escape, yet each insisted the other deserved to live.",
+      "The Betal asks Vikram who showed true greatness of heart.",
+      "Vikram gives his wise answer, forcing the spirit to fly back to the tree."
+    ]
+  },
+  {
+    "id": "story_069",
+    "category": "Panchatantra",
+    "region": "Central Indian Forests",
+    "source_note": "Classic animal fable tradition",
+    "series_title": "The Weaver Bird and the Cloud's Promise",
+    "character_visual_anchor": "3D Pixar Disney animation style, a tiny bright yellow weaver bird with busy wings, lush green canopy background, 9:16 vertical",
+    "core_plot": "A clever weaver bird refuses to build her nest on a shaky branch despite a proud cloud's promise of gentle weather, and when a fierce storm strikes, her caution saves her family.",
+    "episode_beats": [
+      "A proud monsoon cloud promises a golden weaver bird that the winds will never roar.",
+      "The bird thanks the cloud politely but weaves her hanging nest deep inside a sturdy bamboo trunk anyway.",
+      "Neighboring birds mock her caution, trusting the cloud's sweet words completely.",
+      "A sudden, ferocious gale sweeps through the jungle, shattering the weak branches.",
+      "Only the weaver bird's family remains safe, proving preparation is better than promises."
+    ]
+  },
+  {
+    "id": "story_070",
+    "category": "Regional Legend",
+    "region": "Kerala",
+    "source_note": "Adapted from Western Ghats folklore",
+    "series_title": "The Golden Spice of the Western Ghats",
+    "character_visual_anchor": "3D Pixar Disney animation style, a cheerful young hill girl with wild curly hair holding a magical cardamom pod, warm golden hour lighting, 9:16 vertical",
+    "core_plot": "A young girl discovers a magical spice plant that only blooms for the kindest soul, and when she shares her harvest with hungry forest creatures, the valley fills with everlasting fragrance.",
+    "episode_beats": [
+      "A little girl named Meera climbs the misty hills of the Western Ghats in search of the legendary cardamom plant.",
+      "She finds the lone silver plant, but its pods are tightly locked and silent.",
+      "Hungry monkeys and shivering birds cross her path, and she shares her only lunch with them.",
+      "Touched by her pure kindness, the silver plant bursts open, releasing a sweet, golden aroma across the hills.",
+      "Meera learns that true sweetness comes from generosity, not ownership."
+    ]
   }
 ]
