@@ -1118,5 +1118,69 @@
       "Touched by her pure kindness, the silver plant bursts open, releasing a sweet, golden aroma across the hills.",
       "Meera learns that true sweetness comes from generosity, not ownership."
     ]
+  },
+  {
+    "id": "story_071",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Folk legend adapted for children",
+    "series_title": "Tenali Rama and the Crimson Ruby",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama with saffron turban and mischievous smile, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A proud jeweler claims his fake ruby is the magical sun-stone, but Tenali Rama exposes the fraud using a simple mirror and a ray of light, teaching that truth cannot be hidden by false shine.",
+    "episode_beats": [
+      "A boasting jeweler presents a glowing red stone to King Krishnadevaraya.",
+      "The court is amazed, but Tenali Rama suspects a trick.",
+      "Tenali challenges the jeweler to a test of pure sunlight.",
+      "The fake ruby melts under the heat, revealing painted glass.",
+      "The king laughs and rewards Tenali; the proud jeweler learns humility."
+    ]
+  },
+  {
+    "id": "story_072",
+    "category": "Panchatantra Wisdom",
+    "region": "Central Indian Forest",
+    "source_note": "Panchatantra fable adaptation",
+    "series_title": "The Elephant and the Weaver Bird",
+    "character_visual_anchor": "3D Pixar Disney animation style, gentle giant elephant with kind eyes and a tiny bright yellow weaver bird, warm forest lighting, 9:16 vertical",
+    "core_plot": "A mighty elephant threatens to tear down a small tree, but a tiny weaver bird uses teamwork and smart warnings to save the forest, proving that no one is too small to make a big difference.",
+    "episode_beats": [
+      "A proud elephant stomps through the woods, breaking branches carelessly.",
+      "A tiny weaver bird asks him to respect the delicate homes of others.",
+      "The elephant laughs at the bird's small size and ignores the warning.",
+      "A swarm of angry bees, awakened by the chaos, chases the boastful elephant away.",
+      "The humbled elephant apologizes and learns to protect every creature."
+    ]
+  },
+  {
+    "id": "story_073",
+    "category": "Vikram and Betal",
+    "region": "Ujjain",
+    "source_note": "Adapted from Baital Pachisi",
+    "series_title": "King Vikram and the Crystal Lantern",
+    "character_visual_anchor": "3D Pixar Disney animation style, brave King Vikram in royal armor carrying a ghostly Betal on his shoulder, mystical moonlight, 9:16 vertical",
+    "core_plot": "Betal tells a baffling tale about a prince who had to choose between wealth and wisdom, forcing King Vikram to break his silence and answer wisely.",
+    "episode_beats": [
+      "King Vikram carries the talkative ghost Betal through the dark, silent forest.",
+      "Betal poses a tricky riddle about a prince's difficult choice.",
+      "The prince chose a dusty book over a chest of gleaming gold.",
+      "Vikram speaks up to solve the puzzle, breaking his vow of silence.",
+      "Betal laughs and flies back to his tree, leaving Vikram to try again."
+    ]
+  },
+  {
+    "id": "story_074",
+    "category": "Regional Legend",
+    "region": "Punjab",
+    "source_note": "Traditional Punjabi folklore",
+    "series_title": "The Weaver of Golden Grain",
+    "character_visual_anchor": "3D Pixar Disney animation style, cheerful Punjabi weaver with a colorful turban and a spinning wheel, golden wheat field background, 9:16 vertical",
+    "core_plot": "A kind weaver shares his last morsel of bread with a disguised traveler, who rewards him with an endless loom of golden fabric, teaching that sharing multiplies joy.",
+    "episode_beats": [
+      "A poor village weaver has only one loaf of bread left for the winter.",
+      "A tired, hungry traveler knocks on his door asking for food.",
+      "Without hesitation, the weaver shares his meal gladly.",
+      "The traveler reveals himself as a spirit of the harvest and blesses the loom.",
+      "The weaver's threads turn to spun gold, bringing endless prosperity to the village."
+    ]
   }
 ]
