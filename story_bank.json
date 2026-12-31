@@ -1182,5 +1182,69 @@
       "The traveler reveals himself as a spirit of the harvest and blesses the loom.",
       "The weaver's threads turn to spun gold, bringing endless prosperity to the village."
     ]
+  },
+  {
+    "id": "story_075",
+    "category": "Tenali Rama Wit",
+    "region": "Vijayanagara",
+    "source_note": "Folk legend",
+    "series_title": "Tenali Rama and the Floating Lanterns",
+    "character_visual_anchor": "3D Pixar Disney animation style, clever Tenali Rama with orange turban and kind smile, vibrant cinematic lighting, 9:16 vertical",
+    "core_plot": "A proud noble challenges Tenali Rama to light a dark room using only a single unlit candle, but Tenali uses the reflection of the moon and stars to win the wager and humble the aristocrat.",
+    "episode_beats": [
+      "A proud noble mocks Tenali Rama's wisdom in the royal court.",
+      "He wagers that Tenali cannot illuminate a dark pavilion using a single cold candle.",
+      "Tenali accepts the challenge and arrives at midnight with the unlit candle.",
+      "He opens the grand rooftop windows, letting in the brilliant moonlight and starlight which fills the room.",
+      "The king applauds Tenali's wit, teaching that nature's light always shines brighter than pride."
+    ]
+  },
+  {
+    "id": "story_076",
+    "category": "King Vikram and Betal",
+    "region": "Ujjain",
+    "source_note": "Classic folklore adaptation",
+    "series_title": "King Vikram and the Singing Stone",
+    "character_visual_anchor": "3D Pixar Disney animation style, brave King Vikram with golden crown and royal cape, mysterious glowing atmosphere, 9:16 vertical",
+    "core_plot": "Betal asks Vikram a moral puzzle about a prince who sacrifices his kingdom for a beggar's song, testing if duty or compassion should guide a true ruler.",
+    "episode_beats": [
+      "King Vikram carries the talkative corpse-spirit Betal through the silent forest.",
+      "Betal tells the tale of a young prince who gave away his entire treasury to hear a blind orphan sing.",
+      "The prince's ministers called him foolish for trading gold for a mere melody.",
+      "Betal poses the riddle: Was the prince a generous soul or a reckless ruler?",
+      "Vikram answers wisely, reminding Betal that true wealth lies in bringing joy to the brokenhearted."
+    ]
+  },
+  {
+    "id": "story_077",
+    "category": "Panchatantra Wisdom",
+    "region": "Central India",
+    "source_note": "Traditional animal fable",
+    "series_title": "The Weaver's Clever Chameleon",
+    "character_visual_anchor": "3D Pixar Disney animation style, vibrant color-changing chameleon with friendly eyes, lush green forest background, 9:16 vertical",
+    "core_plot": "A chameleon tries to match every colorful fabric in a weaver's shop to hide from predators, but learns that true safety comes from being comfortable in his own skin.",
+    "episode_beats": [
+      "A little chameleon visits a bustling village weaver's shop daily.",
+      "He marvels at the bright silks and quickly mimics every vibrant pattern to impress the other forest animals.",
+      "When a hawk flies overhead, the chameleon frantically shifts colors, confusing even himself.",
+      "He tumbles into a basket of plain grey wool and stays still, realizing he is invisible in his natural state.",
+      "The chameleon escapes safely, teaching that authenticity is better than endless imitation."
+    ]
+  },
+  {
+    "id": "story_078",
+    "category": "Regional Legend",
+    "region": "Assam",
+    "source_note": "Original regional folktale adaptation",
+    "series_title": "The River Girl and the Golden Dolphin",
+    "character_visual_anchor": "3D Pixar Disney animation style, brave young Assamese girl with floral hair clip, glowing river waters, 9:16 vertical",
+    "core_plot": "A kind village girl shares her lunch with a rare river dolphin, who later guides her fishing village through a dangerous monsoon flood.",
+    "episode_beats": [
+      "A young girl named Meera feeds sweet rice cakes to a friendly river dolphin every evening.",
+      "The villagers laugh at her, claiming river creatures only care for themselves.",
+      "A massive monsoon flood suddenly threatens to wash away the riverside huts.",
+      "The grateful dolphin leads Meera and her family to high ground using its glowing tail as a beacon.",
+      "The village honors the dolphin, learning that kindness to nature always returns tenfold."
+    ]
   }
 ]
